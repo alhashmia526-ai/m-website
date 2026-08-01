@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ستدي هب | تواصل معنا</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="home.html" class="brand"><i class="fa-solid fa-graduation-cap"></i> StudyHub | <span>ستدي هب</span></a>
+        <ul class="nav-links">
+            <li><a href="home.html">الرئيسية</a></li>
+            <li><a href="tasks.html">المهام</a></li>
+            <li><a href="features.html">المميزات</a></li>
+            <li><a href="how.html">كيف يعمل؟</a></li>
+            <li><a href="contact.html" class="active">تواصل معنا</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div style="text-align: center; margin-bottom: 40px;">
+            <h1>تواصل معنا</h1>
+            <p style="color: var(--text-muted);">نحن هنا لدعمك وإجابة جميع استفساراتك.</p>
+        </div>
+
+        <div class="grid-2">
+            <!-- معلومات التواصل -->
+            <div style="display: flex; flex-direction: column; gap: 20px;">
+                <div class="card">
+                    <h3 style="margin-bottom: 15px; color: var(--primary-purple);"><i class="fa-solid fa-envelope"></i> البريد الإلكتروني</h3>
+                    <p style="color: var(--text-muted);">support@studyhub.edu</p>
+                </div>
+
+                <div class="card">
+                    <h3 style="margin-bottom: 15px; color: var(--primary-purple);"><i class="fa-solid fa-phone"></i> رقم الهاتف</h3>
+                    <p style="color: var(--text-muted); dir: ltr; text-align: right;">+966 50 000 0000</p>
+                </div>
+            </div>
+
+            <!-- نموذج الملاحظات والاستفسارات -->
+            <div class="card">
+                <h3 style="margin-bottom: 20px;">إرسال ملاحظة أو استفسار</h3>
+                <form>
+                    <div class="form-group">
+                        <label>الاسم الكامل</label>
+                        <input type="text" class="form-control" placeholder="أدخل اسمك" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>البريد الإلكتروني</label>
+                        <input type="email" class="form-control" placeholder="example@domain.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>الرسالة / الملاحظة</label>
+                        <textarea class="form-control" rows="4" placeholder="اكتب استفسارك هنا..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">إرسال الرسالة</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>جميع الحقوق محفوظة © StudyHub 2023</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

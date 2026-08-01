@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ستدي هب | إدارة المهام</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="home.html" class="brand"><i class="fa-solid fa-graduation-cap"></i> StudyHub | <span>ستدي هب</span></a>
+        <ul class="nav-links">
+            <li><a href="home.html">الرئيسية</a></li>
+            <li><a href="tasks.html" class="active">المهام</a></li>
+            <li><a href="features.html">المميزات</a></li>
+            <li><a href="how.html">كيف يعمل؟</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h2 style="margin-bottom: 20px;">لوحة إدارة المهام</h2>
+
+        <div class="tasks-toolbar">
+            <div style="flex: 1; min-width: 200px;">
+                <input type="text" class="form-control" placeholder="بحث سريع عن مهمة..." style="width: 100%;">
+            </div>
+            <a href="home.html" class="btn btn-primary"><i class="fa-solid fa-plus"></i> إضافة مهمة</a>
+            <button class="btn btn-secondary"><i class="fa-solid fa-sort"></i> تنظيم تلقائي حسب التاريخ</button>
+            <button class="btn btn-secondary" style="border-color: #10b981; color: #10b981;"><i class="fa-solid fa-robot"></i> مساعد الذكاء الاصطناعي</button>
+            <button class="btn btn-secondary"><i class="fa-solid fa-check-circle"></i> المهام المكتملة</button>
+        </div>
+
+        <div class="card">
+            <p style="text-align: center; color: var(--text-muted); padding: 40px 0;">
+                <i class="fa-solid fa-list-check" style="font-size: 3rem; margin-bottom: 15px; display: block;"></i>
+                لا توجد مهام حالية، ابدأ بإضافة مهامك الدراسية للتنظيم.
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <p>جميع الحقوق محفوظة © StudyHub 2023</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
